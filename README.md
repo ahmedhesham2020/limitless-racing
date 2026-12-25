@@ -15,14 +15,19 @@ connection for the first setup.
 2. Run it. Windows may say **"Windows protected your PC"**. This demo build isn't signed
    yet, so click **More info**, then **Run anyway**.
 3. Click through the installer. It needs no admin rights. Leave **Create a desktop icon**
-   ticked.
+   ticked. If your PC doesn't have Microsoft WebView2 (Windows 11 does), the installer adds
+   it. The app needs it to show its window.
+
+**Updating from 0.1.0?** Close the app and run the new installer. Your settings, talk
+button, Telegram and voice are kept.
 
 ## 2. First start: the setup
 
 Open **Limitless Racing** from the desktop or the Start menu. The setup has three steps:
 
-1. **Voices.** Click **Download**: about 520 MB, one time only. The engineer's voice comes
-   first, then the speech model that lets you ask questions. This takes a few minutes.
+1. **Voice.** Click a voice to hear it. Pick the one you like and click **Download and
+   continue**: about 520 MB, one time only. The voice comes first, then the speech model that
+   lets you ask questions. It takes a few minutes, and you can carry on with the setup meanwhile.
 2. **Talk button.** Click **Find my button**, then press the button on your wheel that you
    want to talk with. You can skip this and do it later from **Settings**.
 3. **Telegram** (optional), to get each day's session logs on your phone:
@@ -50,11 +55,31 @@ Then click **Start racing**.
 **It can't hear you?** Open Windows Settings → Privacy & security → Microphone and allow
 desktop apps to use the microphone.
 
+## Settings
+
+Click **Settings**. Each part has its own page:
+
+- **Voice:** click a voice to hear it and use it. A voice you don't have yet is downloaded
+  first. If your engineer is running, the new voice speaks from the next START.
+- **Sound:** can't hear him over the engine? Raise **Engineer volume**, and keep **Lower
+  iRacing while he talks** on. **Test over engine noise** lets you try it without driving.
+  **Play through** picks your headset or speakers.
+- **Talk button:** find or change your wheel button. Press STOP first.
+- **Telegram:** connect, send a test message or disconnect.
+- **About:** the version, your files and the guided setup.
+
 ## Where your files are
 
 Your settings, Telegram details, debriefs, logs and voice models are in
 `%LOCALAPPDATA%\Limitless Racing`. Uninstalling the app (Windows Settings → Apps) keeps them.
 To remove them too, delete that folder.
+
+## If something goes wrong
+
+- **The window doesn't open and a message names WebView2:** install "WebView2 Runtime" from
+  Microsoft, then open the app again.
+- **iRacing stays quiet after a crash:** open Limitless Racing again while iRacing is
+  running. It puts iRacing's volume back. You can also do it in Windows' volume mixer.
 
 ## Demo phase
 
