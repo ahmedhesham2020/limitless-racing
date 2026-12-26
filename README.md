@@ -18,8 +18,8 @@ connection for the first setup.
    ticked. If your PC doesn't have Microsoft WebView2 (Windows 11 does), the installer adds
    it. The app needs it to show its window.
 
-**Updating from 0.1.0?** Close the app and run the new installer. Your settings, talk
-button, Telegram and voice are kept.
+**Updating from 0.1.0 or 0.2.0?** Close the app and run the new installer one last time. Your
+settings, talk button, Telegram and voice are kept. From 0.3.0 the app updates itself.
 
 ## 2. First start: the setup
 
@@ -55,6 +55,17 @@ Then click **Start racing**.
 **It can't hear you?** Open Windows Settings → Privacy & security → Microphone and allow
 desktop apps to use the microphone.
 
+## Updates
+
+When you open the app, it looks for a new version. If there is one, a card shows what's new:
+
+- **Update now** downloads it (about 130 MB), closes the app, installs it and opens it again.
+- **Later** hides the card until you open the app again.
+
+You can also check any time in **Settings → Updates**, or turn the automatic check off there.
+The app never updates while your engineer is running, and only installs files signed by
+Limitless Racing.
+
 ## Settings
 
 Click **Settings**. Each part has its own page:
@@ -66,6 +77,7 @@ Click **Settings**. Each part has its own page:
   **Play through** picks your headset or speakers.
 - **Talk button:** find or change your wheel button. Press STOP first.
 - **Telegram:** connect, send a test message or disconnect.
+- **Updates:** check for a new version, install it, or turn the automatic check off.
 - **About:** the version, your files and the guided setup.
 
 ## Where your files are
@@ -80,6 +92,8 @@ To remove them too, delete that folder.
   Microsoft, then open the app again.
 - **iRacing stays quiet after a crash:** open Limitless Racing again while iRacing is
   running. It puts iRacing's volume back. You can also do it in Windows' volume mixer.
+- **The update did not finish, or could not start:** nothing is lost. Download the newest
+  installer from the [latest release](https://github.com/ahmedhesham2020/limitless-racing/releases/latest) and run it.
 
 ## Demo phase
 
